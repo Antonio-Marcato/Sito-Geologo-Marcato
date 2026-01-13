@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contatti - Studio Geologico Marcato</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="img/logo1/Logo1.png" />
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="overlay" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <img src="img/logo1/Logo1.png" alt="Logo Studio Geologico Marcato" class="hero-logo" />
+      <h1>Contatti</h1>
+      <p>Scrivimi o chiamami per una prima valutazione</p>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" aria-label="Menu principale">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="chi-sono.html">Chi sono</a></li>
+      <li><a href="servizi.html">Servizi</a></li>
+      <li><a href="lavori.html">Lavori</a></li>
+      <li><a href="contatti.html" class="active">Contatti</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- INTRO -->
+  <section class="intro">
+    <h2>Contatti</h2>
+    <p>
+      Per informazioni, consulenze o richieste di sopralluogo puoi contattarmi
+      ai recapiti sottostanti.
+    </p>
+
+    <section class="intro">
+  <h2>Contatti</h2>
+
+  <p style="margin-top: 18px;">
+    <strong>Telefono:</strong>
+    <a href="tel:+390782667842">+39 0782 667842</a><br>
+    <strong>Email:</strong>
+    <a href="mailto:studio@geologomarcato.it">studio@geologomarcato.it</a><br>
+    <strong>Sede:</strong>Sardegna</p> <p><strong>Provincia:</strong>Ogliastra</p><strong>Città:</strong>Tortoli
+  </p>
+
+  <form action="mailto:studio@geologomarcato.it" method="post" enctype="text/plain" style="margin-top:25px;">
+    <input type="text" name="Nome" placeholder="Il tuo nome" required style="width:100%; margin-bottom:10px;">
+    <input type="email" name="Email" placeholder="La tua email" required style="width:100%; margin-bottom:10px;">
+    <textarea name="Messaggio" placeholder="Scrivi il tuo messaggio" rows="5" required style="width:100%;"></textarea>
+
+    <button type="submit" class="btn" style="margin-top:15px;">
+      Invia messaggio
+    </button>
+  </form>
+</section>
+
+
+  <!-- MAPPA (OpenStreetMap) -->
+  <section class="map-card" aria-label="Mappa sede studio">
+  <iframe
+    src="https://www.openstreetmap.org/export/embed.html?bbox=9.69924330711365%2C39.92230171091143%2C9.704264402389528%2C39.92493465541581&amp;layer=mapnik&amp;marker=39.92361820096112%2C9.701753854751587"
+    loading="lazy">
+  </iframe>
+</section>
+
+
+</main>
+
+  <footer class="footer">
+    <p>© 2025 - Geologo Marcato</p>  
+     <span style="display:block; font-size:0.85rem; opacity:0.6;">
+      Sito web: sviluppo interno – ing. Antonio Marcato
+    </span>
+  </footer>
+
+
+</body>
+</html>
